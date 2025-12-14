@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="#EEEEEE"
+    tools:context=".FilmDataActivity">
+
+    <!-- TÍTULO -->
+    <TextView
+        android:id="@+id/tvTituloPelicula"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Datos de la película"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:paddingBottom="24dp" />
+
+    <!-- BOTÓN 1 -->
+    <Button
+        android:id="@+id/btnVerRelacionada"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Ver película relacionada"
+        app:layout_constraintTop_toBottomOf="@id/tvTituloPelicula"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="32dp" />
+
+    <!-- BOTÓN 2 -->
+    <Button
+        android:id="@+id/btnEditarPelicula"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Editar película"
+        app:layout_constraintTop_toBottomOf="@id/btnVerRelacionada"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp" />
+
+    <!-- BOTÓN 3 -->
+    <Button
+        android:id="@+id/btnVolverPrincipal"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Volver a la principal"
+        app:layout_constraintTop_toBottomOf="@id/btnEditarPelicula"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

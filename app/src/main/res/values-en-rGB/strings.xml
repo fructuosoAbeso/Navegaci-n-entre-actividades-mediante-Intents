@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Film Library</string>
+    <string name="creado_por">Created by Fructuoso Nguema</string>
+    <string name="foto_autor">Author photo</string>
+    <string name="ir_al_sitio">Go to website</string>
+    <string name="obtener_soporte">Get support</string>
+    <string name="volver">Back</string>
+    <string name="lengs_en">EN</string>
+</resources>
+

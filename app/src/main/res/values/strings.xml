@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name" translatable="false">Filmoteca</string>
+    <string name="creado_por" translatable="false">Creada por Fructuoso Nguema</string>
+    <string name="foto_autor">Foto del autor</string>
+    <string name="ir_al_sitio">Ir al sitio web</string>
+    <string name="obtener_soporte">Obtener soporte</string>
+    <string name="volver">Volver</string>
+    <string name="lengs_en">EN</string>
+</resources>
